@@ -3,9 +3,9 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "@convex-dev/auth": "0.0.96",
+    "@convex-dev/auth": "0.0.98",
     "@auth/core": "0.41.3",
-    "convex": "^1.49.0",
+    "convex": "^1.51.0",
     "jose": "5.10.0"
   }
 }
