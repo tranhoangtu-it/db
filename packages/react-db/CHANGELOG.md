@@ -1,5 +1,14 @@
 # @tanstack/react-db
 
+## 1.0.0-rc.1.7
+
+### Patch Changes
+
+- Reduce the initial JavaScript download for eager React and Query DB apps. Load on-demand and persisted Query sync as needed. Preserve refetch settlement during startup and support built-in functions in manually constructed query expressions. ([#2500](https://github.com/TanStack/db/pull/2500))
+
+- Updated dependencies [[`c54b6f3`](https://github.com/TanStack/db/commit/c54b6f30ba7af9b146cdbcc7797ffc7035124629), [`bc9de77`](https://github.com/TanStack/db/commit/bc9de77d60d3602f02dc5c1ace0520ab7784cd26), [`777ead8`](https://github.com/TanStack/db/commit/777ead8611e3329af54a4c451122e91344796e1e)]:
+  - @tanstack/db@1.0.0-rc.1.7
+
 ## 1.0.0-rc.1.6
 
 ### Patch Changes

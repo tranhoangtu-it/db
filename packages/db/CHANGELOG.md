@@ -1,5 +1,18 @@
 # @tanstack/db
 
+## 1.0.0-rc.1.7
+
+### Patch Changes
+
+- Preserve SQLite Collection metadata during peer reloads and recovery from failed reads. Validate rows accepted during a sync hold even after their on-demand subscription retires. ([#2493](https://github.com/TanStack/db/pull/2493))
+
+- Reduce the initial JavaScript download for eager React and Query DB apps. Load on-demand and persisted Query sync as needed. Preserve refetch settlement during startup and support built-in functions in manually constructed query expressions. ([#2500](https://github.com/TanStack/db/pull/2500))
+
+- Speed up indexed query filters and ordered collection snapshots. Reuse B-tree equality buckets during intersections and cache ordering values during a scan. ([#2502](https://github.com/TanStack/db/pull/2502))
+
+- Updated dependencies [[`bc9de77`](https://github.com/TanStack/db/commit/bc9de77d60d3602f02dc5c1ace0520ab7784cd26)]:
+  - @tanstack/db-ivm@1.0.0-rc.1.5
+
 ## 1.0.0-rc.1.6
 
 ### Patch Changes

@@ -1,5 +1,11 @@
 # @tanstack/db-ivm
 
+## 1.0.0-rc.1.5
+
+### Patch Changes
+
+- Reduce the initial JavaScript download for eager React and Query DB apps. Load on-demand and persisted Query sync as needed. Preserve refetch settlement during startup and support built-in functions in manually constructed query expressions. ([#2500](https://github.com/TanStack/db/pull/2500))
+
 ## 1.0.0-rc.1.4
 
 ### Patch Changes
